@@ -7,7 +7,7 @@ public abstract class Product
     public string Category { get; set; } = "";
     public string Size { get; set; } = "";
     public string Color { get; set; } = "";
-    public string Condition { get; set; } = "Добрий";
+    public string Condition { get; set; } = "Dobry";
     public decimal Price { get; set; }
     public int Quantity { get; set; }
 

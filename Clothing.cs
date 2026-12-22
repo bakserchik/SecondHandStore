@@ -11,5 +11,5 @@ public sealed class Clothing : Product
         : base(name, category, size, color, condition, price, quantity)
     { Material = material; Season = season; }
 
-    public override string GetProductType() => "Одяг";
+    public override string GetProductType() => "Odzież";
 }

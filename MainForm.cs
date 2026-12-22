@@ -12,7 +12,7 @@ public class MainForm : Form
 
     public MainForm()
     {
-        Text = "Second Hand Store — керування магазином";
+        Text = "Second Hand Store — Zarządzanie";
         Width = 1120; Height = 720; StartPosition = FormStartPosition.CenterScreen;
         BackColor = Color.FromArgb(247, 246, 242);
         BuildUi(); LoadProducts();
